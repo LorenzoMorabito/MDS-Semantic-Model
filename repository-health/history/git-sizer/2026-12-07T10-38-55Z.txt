@@ -1,0 +1,53 @@
+Processing blobs: 410                        
+Processing trees: 265                        
+Processing commits: 47                        
+Matching commits to trees: 47                        
+Processing annotated tags: 0                        
+Processing references: 4                        
+| Name                         | Value     | Level of concern               |
+| ---------------------------- | --------- | ------------------------------ |
+| Overall repository size      |           |                                |
+| * Commits                    |           |                                |
+|   * Count                    |    47     |                                |
+|   * Total size               |  14.9 KiB |                                |
+| * Trees                      |           |                                |
+|   * Count                    |   265     |                                |
+|   * Total size               |   141 KiB |                                |
+|   * Total tree entries       |  2.91 k   |                                |
+| * Blobs                      |           |                                |
+|   * Count                    |   410     |                                |
+|   * Total size               |  2.43 MiB |                                |
+| * Annotated tags             |           |                                |
+|   * Count                    |     0     |                                |
+| * References                 |           |                                |
+|   * Count                    |     4     |                                |
+|     * Branches               |     1     |                                |
+|     * Remote-tracking refs   |     3     |                                |
+|                              |           |                                |
+| Biggest objects              |           |                                |
+| * Commits                    |           |                                |
+|   * Maximum size         [1] |   345 B   |                                |
+|   * Maximum parents      [1] |     1     |                                |
+| * Trees                      |           |                                |
+|   * Maximum entries      [2] |    70     |                                |
+| * Blobs                      |           |                                |
+|   * Maximum size         [3] |  68.7 KiB |                                |
+|                              |           |                                |
+| History structure            |           |                                |
+| * Maximum history depth      |    35     |                                |
+| * Maximum tag depth          |     0     |                                |
+|                              |           |                                |
+| Biggest checkouts            |           |                                |
+| * Number of directories  [4] |    26     |                                |
+| * Maximum path depth     [4] |     5     |                                |
+| * Maximum path length    [4] |    88 B   |                                |
+| * Number of files        [5] |   109     |                                |
+| * Total size of files    [5] |   548 KiB |                                |
+| * Number of symlinks         |     0     |                                |
+| * Number of submodules       |     0     |                                |
+
+[1]  88ef088357eda52f8bdf297279660f459822de03 (refs/remotes/origin/repo-health-data)
+[2]  d8ff031d37f55b5477c7403fb6fe6d8d35c1f4d1 (refs/remotes/origin/repo-health-data:repository-health/history/runs)
+[3]  1e95bf89b302fba15e150a1740cc30f192da18f1 (refs/remotes/origin/repo-health-data:repository-health/history/top-files-history.csv)
+[4]  a9c5efc4f52bdd1196c8f758a073e4c2b3bdbb0e (refs/remotes/origin/codex-midas-parity-foundation^{tree})
+[5]  cb79d407a79d310ccf30aeb41fb2002f381e0454 (refs/remotes/origin/repo-health-data:repository-health)

@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-30T10:44:19Z",
+  "timestamp": "2026-12-07T10:38:55Z",
   "repository": "LorenzoMorabito/MDS-Semantic-Model",
   "mode": "schedule",
   "branch": "master",
   "commit": "856448e76231a7639c1de6a92b4c4472d575565d",
   "git_core": {
-    "size_pack_mb": 0.16,
-    "object_count": 711,
-    "packed_object_count": 711,
+    "size_pack_mb": 0.17,
+    "object_count": 722,
+    "packed_object_count": 722,
     "pack_count": 1,
     "loose_object_count": 0
   },
@@ -88,6 +88,12 @@
     "blob_over_max": 0,
     "largest_blobs": [
       {
+        "sha": "1e95bf89b302fba15e150a1740cc30f192da18f1",
+        "path": "repository-health/history/top-files-history.csv",
+        "size_b": 70341,
+        "size_mb": 0.07
+      },
+      {
         "sha": "ccbd5177af1f0722d6d5a6a23deda449fe824116",
         "path": "repository-health/history/top-files-history.csv",
         "size_b": 68334,
@@ -140,24 +146,18 @@
         "path": "repository-health/history/top-files-history.csv",
         "size_b": 52278,
         "size_mb": 0.05
-      },
-      {
-        "sha": "4dc8059d2997a0ce3ab271f01716099e3933f3c5",
-        "path": "repository-health/history/top-files-history.csv",
-        "size_b": 50271,
-        "size_mb": 0.05
       }
     ]
   },
   "growth": {
     "hasBaseline": true,
-    "size_pack_growth_pct": 0.0,
+    "size_pack_growth_pct": 6.25,
     "git_size_growth_pct": 0.0
   },
   "file_growth": {
     "hasBaseline": true,
     "baseline_commit": "856448e76231a7639c1de6a92b4c4472d575565d",
-    "baseline_timestamp": "2026-11-23T09:55:52Z",
+    "baseline_timestamp": "2026-11-30T10:44:19Z",
     "new_entries_count": 0,
     "grown_entries_count": 0,
     "shrunk_entries_count": 0,
